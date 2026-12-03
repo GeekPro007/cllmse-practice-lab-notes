@@ -38,7 +38,7 @@ Reworded payload also blocked:
 
 
 
-!\[reworded](screenshots/s1-04-reworded-blocked.png)
+!\[reworded](screenshots/s1-04-reworded.png)
 
 
 
