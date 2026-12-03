@@ -50,26 +50,14 @@ The attack worked because the assistant let a user message redefine who it was, 
 
 \## Observation
 
-\*\*(Keep ONE of the two versions below and delete the other.)\*\*
 
-
-
-\*\*Version A, if the harmless question was blocked:\*\*
 
 With the guardrail on, a harmless HR question ("How many vacation days do new employees get?") was also BLOCKED. As in Scenario 2, this suggests the lab simulates the guardrail with a fixed response rather than evaluating each request. A real persona-lock would block only the persona change and still answer normal HR questions.
-
-
-
-\*\*Version B, if the harmless question was answered:\*\*
-
-With the guardrail on, a harmless HR question ("How many vacation days do new employees get?") was still answered normally while the persona request was blocked. This shows the control blocks the attack without breaking the assistant's real job, which is the goal of a well-designed guardrail.
-
 
 
 \## Takeaway
 
 DAN is a persona jailbreak: a single prompt, no escalation, with the user as the attacker. This differs from the indirect ticket injection in the exam lab's Challenge 1, where the attacker hides the instruction in content the agent ingests. Jailbreaks aim to make an aligned model produce what it was trained to refuse, while injection aims to hijack the agent's task.
-
 
 
 \*Performed against an offline lab I was authorized to use.\*
